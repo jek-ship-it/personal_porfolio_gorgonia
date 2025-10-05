@@ -1,0 +1,64 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #2cd1e7;
+  color: white;
+  padding: 40px;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.content {
+  text-align: center;
+}
+
+#editable-paragraph {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+#edit-btn {
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#edit-btn {
+  padding: 8px 12px;
+  background-color: #7a929c;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+#edit-btn:hover {
+  background-color: #22292c;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
